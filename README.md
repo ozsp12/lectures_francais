@@ -16,6 +16,10 @@ Les leçons privilégient les dialogues contextualisés entre **Oz** et **Doroth
 
 Chaque séance peut comprendre une couverture avec un résumé bilingue, des sections commençant sur de nouvelles pages, des tableaux de conjugaison, une transcription phonétique, des exercices et une courte biographie d'une personnalité francophone. Les séries illustrées de vocabulaire sont réparties par thèmes, notamment les objets, les lieux, les couleurs et l'alimentation, avec neuf mots par groupe.
 
+## Guide de rédaction des leçons
+
+La [Leçon 01](Le%C3%A7on_01/lesson01.pdf) constitue le modèle pédagogique et typographique du cours. Les [instructions pour les agents](AGENTS.md) et le [guide de génération des leçons](SKILL.md) définissent la méthode de rédaction, d’illustration, de composition et de vérification à suivre pour les séances suivantes.
+
 ## Compilation
 
 Les documents sont composés avec **LuaLaTeX**, au format **A5**. À partir du répertoire d'une leçon, la compilation du fichier principal s'effectue normalement avec :
@@ -25,7 +29,7 @@ lualatex lesson01.tex
 lualatex lesson01.tex
 ```
 
-Les images utilisées par le document doivent être conservées dans le sous-répertoire `images/`. Le nom du fichier principal peut évoluer lors des prochaines séances.
+Les images utilisées par le document doivent être conservées dans le sous-répertoire `images/`. Chaque leçon suit la numérotation `lessonNN.tex` et `lessonNN.pdf`, dans le répertoire `Leçon_NN/`.
 
 ## À propos de l’auteur
 
